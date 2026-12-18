@@ -3,6 +3,16 @@
 Team Hydra's project for the Khalifa University–UNESCO Global Water Hackathon 2026
 (Theme 3: Smart, Digital and AI-Enabled Water Systems, team CMAT-00135).
 
+**Best Theme Award** (Theme 3) at the Khalifa University–UNESCO Global Water Hackathon 2026, presented at the
+UN Water Conference in Abu Dhabi, December 2026.
+
+**Paper:** M. W. Mohamed Kaisar and M. Fawaz, "TrustFlow: Physics and Energy Invariants Against Concealment
+Attacks on AI Monitoring of Seawater Reverse-Osmosis Plants," preprint, Zenodo, 2026.
+[doi:10.5281/zenodo.24716609](https://doi.org/10.5281/zenodo.24716609)
+
+**Try it online:** [live demo](https://huggingface.co/spaces/was177/TrustFlow) ·
+[baseline detector on Hugging Face](https://huggingface.co/was177/trustflow-detector)
+
 ## The idea in plain words
 
 Most of the drinking water in the Gulf comes from desalination plants that push seawater through
@@ -57,7 +67,7 @@ been tested in simulation, because no public dataset includes pump power.
 
 ## Try the demo
 
-Open `results/trustflow_demo.html` in any browser. It plays out in three acts: the attacker fools the
+Open it [online on Hugging Face](https://huggingface.co/spaces/was177/TrustFlow), or open `results/trustflow_demo.html` in any browser. It plays out in three acts: the attacker fools the
 AI but the physics checks catch it; the attacker replays normal readings and every process check goes
 quiet; then the pump's power meter gives the game away. Add `#act=2&t=end` to the
 address to jump straight to a moment.
